@@ -106,7 +106,7 @@ export default function QuotePDF({ quote: q, base }: { quote: Quote; base: strin
   const contactLine = [q.brand.phone, q.brand.email].filter(Boolean).join("  ·  ");
 
   return (
-    <Document title={`${q.trip.title || "Travel"} quotation${q.client.name ? ` for ${q.client.name}` : ""}`} author={brand} creator="Quick Quotes by IP" producer="Quick Quotes by IP">
+    <Document title={`${q.trip.title || "Travel"} quotation${q.client.name ? ` for ${q.client.name}` : ""}`} author={brand} creator="Trip Quote by IP" producer="Trip Quote by IP">
       <Page size="A4" style={s.page}>
         <View style={s.cover}>
           {/* eslint-disable-next-line jsx-a11y/alt-text */}
@@ -241,7 +241,7 @@ export default function QuotePDF({ quote: q, base }: { quote: Quote; base: strin
           <Text render={({ pageNumber, totalPages }) => `Page ${pageNumber} of ${totalPages}`} />
         </View>
         <Text fixed style={{ position: "absolute", bottom: 10, left: 0, right: 0, textAlign: "center", fontSize: 6.5, color: "#A9A6C6" }}>
-          Made with <Text style={s.made}>Quick Quotes by IP</Text>
+          Made with <Text style={s.made}>Trip Quote by IP</Text>
         </Text>
       </Page>
     </Document>

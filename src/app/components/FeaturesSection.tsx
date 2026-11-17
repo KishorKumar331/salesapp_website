@@ -72,7 +72,7 @@ export default function FeaturesSection() {
             The Complete CRM Travel System for <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0E3B34] to-[#E0A23B]">Growing Agencies</span>
           </h2>
           <p className="text-base sm:text-lg text-gray-600 font-medium max-w-2xl mx-auto leading-relaxed">
-            QuickQuote combines high-speed travel itinerary generation with client lead management. Built for travel agents, DMCs, and boutique tour operators handling both retail and B2B corporate sales.
+            Trip Quote combines high-speed travel itinerary generation with client lead management. Built for travel agents, DMCs, and boutique tour operators handling both retail and B2B corporate sales.
           </p>
         </div>
 

@@ -41,7 +41,7 @@ export default function WhatsAppStory() {
           <div className="eyebrow">This is what speed looks like</div>
           <h2>Enquiry at 9:41. Quote at 9:42. Booked by 9:44.</h2>
           <p className="sub">
-            The seller who replies first usually wins, especially against agencies with a whole team. With Quick Quotes,
+            The seller who replies first usually wins, especially against agencies with a whole team. With Trip Quote,
             that seller is you.
           </p>
           <div className="timeline">

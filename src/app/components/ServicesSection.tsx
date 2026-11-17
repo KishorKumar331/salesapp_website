@@ -16,7 +16,7 @@ import {
 
 export default function ServicesSection() {
   const whatsappNumber = '918882414703';
-  const websiteInquiryMsg = encodeURIComponent("Hi QuickQuote team! I'm interested in getting a Custom Travel Agency Website. Please share details and pricing.");
+  const websiteInquiryMsg = encodeURIComponent("Hi Trip Quote team! I'm interested in getting a Custom Travel Agency Website. Please share details and pricing.");
   const whatsappWebsiteUrl = `https://wa.me/${whatsappNumber}?text=${websiteInquiryMsg}`;
 
   const services = [
@@ -51,7 +51,7 @@ export default function ServicesSection() {
       tagline: 'Close inquiries on-the-go straight from your pocket',
       priceDisplay: '₹1,999',
       priceSubtext: 'Comes included with Web Dashboard access',
-      description: 'Never miss a lead while traveling or out of the office. The QuickQuote mobile app syncs instantly with your dashboard so you can dispatch quotes straight to client WhatsApp chats.',
+      description: 'Never miss a lead while traveling or out of the office. The Trip Quote mobile app syncs instantly with your dashboard so you can dispatch quotes straight to client WhatsApp chats.',
       features: [
         'Official app on Google Play Store with instant login',
         'Real-time two-way cloud sync with Web Dashboard',
@@ -73,7 +73,7 @@ export default function ServicesSection() {
       tagline: 'Your 24/7 client booking storefront & automated lead magnet',
       priceDisplay: 'Connect With Us',
       priceSubtext: 'Custom quote tailored to your agency scale',
-      description: 'A modern, high-converting travel website on your custom domain (.com / .in). Directly connected to your QuickQuote CRM so client package inquiries land straight into your pipeline.',
+      description: 'A modern, high-converting travel website on your custom domain (.com / .in). Directly connected to your Trip Quote CRM so client package inquiries land straight into your pipeline.',
       features: [
         'Bespoke branded design on your own custom domain',
         'Direct CRM integration — zero manual lead re-entry',

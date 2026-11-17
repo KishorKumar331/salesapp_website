@@ -3,8 +3,8 @@ import Footer from "../components/Footer";
 import { WHATSAPP_URL } from "../components/home/links";
 
 export const metadata: Metadata = {
-  title: "Cancellation Policy | Quick Quotes by IP",
-  description: "Quick Quotes is free to start, there is no lock-in, and you can cancel any time.",
+  title: "Cancellation Policy | Trip Quote by IP",
+  description: "Trip Quote is free to start, there is no lock-in, and you can cancel any time.",
 };
 
 const UPDATED = "29 October 2026";
@@ -30,12 +30,12 @@ export default function RefundPolicyPage() {
             <span className="tag">Cancellation policy</span>
             <h1 style={{ maxWidth: 820 }}>Try it free. <em>Cancel any time.</em></h1>
             <p className="lead" style={{ maxWidth: 680 }}>
-              Quick Quotes is free to start, so you can try everything before you pay. Once you subscribe, there&apos;s
+              Trip Quote is free to start, so you can try everything before you pay. Once you subscribe, there&apos;s
               no lock-in and no cancellation fee: stop whenever you like.
             </p>
             <div className="meta">
               <span>Last updated: {UPDATED}</span>
-              <span>Applies to all Quick Quotes subscriptions</span>
+              <span>Applies to all Trip Quote subscriptions</span>
             </div>
             <div className="summary">
               <div><b>Free to start</b>Try quoting before you pay anything.</div>
@@ -59,7 +59,7 @@ export default function RefundPolicyPage() {
               <h2>1. Try it free first</h2>
               <p>
                 You can sign up and start making quotes without paying. We encourage you to use the free version to make
-                sure Quick Quotes suits your business before you subscribe.
+                sure Trip Quote suits your business before you subscribe.
               </p>
             </section>
 
@@ -89,7 +89,7 @@ export default function RefundPolicyPage() {
             <section id="payments">
               <h2>4. Payments already made</h2>
               <p>
-                Because you can try Quick Quotes free before subscribing, each monthly payment simply covers that month
+                Because you can try Trip Quote free before subscribing, each monthly payment simply covers that month
                 of service. When you cancel, we stop all future payments and you keep full access until that month ends.
                 Payments already made, including for part months or months with less use, aren&apos;t returned.
               </p>
@@ -119,7 +119,7 @@ export default function RefundPolicyPage() {
             <section id="travellers">
               <h2>6. Your clients&apos; bookings</h2>
               <p>
-                Quick Quotes is software that helps you make quotes and invoices. We don&apos;t sell travel or hold your
+                Trip Quote is software that helps you make quotes and invoices. We don&apos;t sell travel or hold your
                 travellers&apos; money. Cancellations and refunds for trips you sell are between you and your clients,
                 under your own terms and your suppliers&apos; rules.
               </p>

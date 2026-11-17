@@ -75,7 +75,7 @@ export default function GroupBookingsSection() {
                 Instant PDF Quotations
               </h3>
               <p className="text-gray-600 font-medium leading-relaxed mb-6">
-                Generate branded day-wise itineraries and payment links faster than standalone itinerary builders. Is Travefy a CRM? While Travefy builds itineraries, QuickQuote unifies the complete travel CRM pipeline and quoting engine in one place.
+                Generate branded day-wise itineraries and payment links faster than standalone itinerary builders. Is Travefy a CRM? While Travefy builds itineraries, Trip Quote unifies the complete travel CRM pipeline and quoting engine in one place.
               </p>
 
               <div className="space-y-3 pt-2">

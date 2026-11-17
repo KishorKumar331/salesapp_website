@@ -58,10 +58,10 @@ export default function ComparisonSection() {
             Industry Evaluation & Alternatives
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans font-black text-gray-900 mb-6 tracking-tight">
-            Why Modern Agencies Choose <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0E3B34] to-[#E0A23B]">QuickQuote</span> Over Generic CRMs
+            Why Modern Agencies Choose <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0E3B34] to-[#E0A23B]">Trip Quote</span> Over Generic CRMs
           </h2>
           <p className="text-base sm:text-lg text-gray-600 font-medium max-w-3xl mx-auto leading-relaxed">
-            Wondering <strong className="text-gray-900">what software do travel agents use</strong> today? Traditional platforms featured on famous 10 best CRM software lists are often expensive and overloaded with generic corporate settings. QuickQuote focuses strictly on travel desk essentials: multi-city itineraries, supplier cost management, automated client follow-ups, and one-click quote-to-booking conversion.
+            Wondering <strong className="text-gray-900">what software do travel agents use</strong> today? Traditional platforms featured on famous 10 best CRM software lists are often expensive and overloaded with generic corporate settings. Trip Quote focuses strictly on travel desk essentials: multi-city itineraries, supplier cost management, automated client follow-ups, and one-click quote-to-booking conversion.
           </p>
         </div>
 
@@ -79,7 +79,7 @@ export default function ComparisonSection() {
               No Enterprise Bloat
             </h3>
             <p className="text-gray-600 text-sm sm:text-base leading-relaxed font-medium">
-              Skip the 6-month setup, expensive consulting retainers, and endless dropdowns of tools like Salesforce CRM for travel agency use. QuickQuote is ready in 30 seconds with no developer needed.
+              Skip the 6-month setup, expensive consulting retainers, and endless dropdowns of tools like Salesforce CRM for travel agency use. Trip Quote is ready in 30 seconds with no developer needed.
             </p>
           </div>
 
@@ -108,7 +108,7 @@ export default function ComparisonSection() {
                 <th className="py-5 px-6 text-sm font-black text-gray-900 uppercase tracking-wider">Feature & Capabilities</th>
                 <th className="py-5 px-6 text-sm font-black text-[#0E3B34] bg-[#0E3B34]/5 uppercase tracking-wider border-x border-[#0E3B34]/10">
                   <div className="flex items-center gap-1.5">
-                    <span className="text-[#E0A23B] font-black">★</span> QuickQuote
+                    <span className="text-[#E0A23B] font-black">★</span> Trip Quote
                   </div>
                 </th>
                 <th className="py-5 px-6 text-sm font-bold text-gray-500 uppercase tracking-wider">Salesforce CRM</th>
@@ -136,7 +136,7 @@ export default function ComparisonSection() {
             href="https://quick-quote.incognitosolution.com"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-[#0E3B34] to-[#1C6C5E] hover:from-[#1C6C5E] hover:to-[#0E3B34] text-white px-8 py-4 rounded-full font-black text-base shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5"
           >
-            Switch to QuickQuote Free <ArrowRight className="w-5 h-5" />
+            Switch to Trip Quote Free <ArrowRight className="w-5 h-5" />
           </a>
         </div>
 

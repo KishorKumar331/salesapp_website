@@ -7,12 +7,12 @@ const faqs = [
   {
     category: "CRM Basics",
     question: "What is CRM software and how does it work for travel agents?",
-    answer: "A travel CRM organizes client inquiries, tracks quote revisions, and automates booking follow-ups. QuickQuote automates administrative work so travel planners can turn inquiries into confirmed bookings faster."
+    answer: "A travel CRM organizes client inquiries, tracks quote revisions, and automates booking follow-ups. Trip Quote automates administrative work so travel planners can turn inquiries into confirmed bookings faster."
   },
   {
     category: "Transfers & Logistics",
-    question: "Can QuickQuote handle transportation and group transfers?",
-    answer: "Yes. QuickQuote lets you itemize flight legs, transfers, hotel vouchers, and sightseeing activities into one clear, itemized itinerary. It functions seamlessly as modern CRM software for transportation companies, ground handlers, and tour operators."
+    question: "Can Trip Quote handle transportation and group transfers?",
+    answer: "Yes. Trip Quote lets you itemize flight legs, transfers, hotel vouchers, and sightseeing activities into one clear, itemized itinerary. It functions seamlessly as modern CRM software for transportation companies, ground handlers, and tour operators."
   },
   {
     category: "Legal & Setup",

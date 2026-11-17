@@ -3,8 +3,8 @@ import Link from "next/link";
 import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Quick Quotes by IP",
-  description: "The terms for using Quick Quotes, the travel quotation and booking software by IP.",
+  title: "Terms & Conditions | Trip Quote by IP",
+  description: "The terms for using Trip Quote, the travel quotation and booking software by IP.",
 };
 
 const UPDATED = "31 October 2026";
@@ -28,9 +28,9 @@ export default function TermsPage() {
         <header className="hero legal-hero">
           <div className="wrap" style={{ display: "block" }}>
             <span className="tag">Terms &amp; conditions</span>
-            <h1 style={{ maxWidth: 820 }}>The terms for using <em>Quick Quotes.</em></h1>
+            <h1 style={{ maxWidth: 820 }}>The terms for using <em>Trip Quote.</em></h1>
             <p className="lead" style={{ maxWidth: 680 }}>
-              These terms apply when you use Quick Quotes by IP as a travel seller, agent, sub-agent or partner. By
+              These terms apply when you use Trip Quote by IP as a travel seller, agent, sub-agent or partner. By
               using our web dashboard, Android app or quote tools, you agree to them.
             </p>
             <div className="meta">
@@ -58,8 +58,8 @@ export default function TermsPage() {
             <section id="relationship">
               <h2>1. Our relationship</h2>
               <p>
-                IP provides Quick Quotes, a business-to-business software platform for travel management. We are a
-                technology provider, not a travel supplier or principal. You use Quick Quotes as an independent
+                IP provides Trip Quote, a business-to-business software platform for travel management. We are a
+                technology provider, not a travel supplier or principal. You use Trip Quote as an independent
                 business.
               </p>
               <p>
@@ -70,7 +70,7 @@ export default function TermsPage() {
             <section id="pricing">
               <h2>2. Your pricing and your clients</h2>
               <p>
-                You have full control over the markups you add to costs in Quick Quotes. You are responsible for making
+                You have full control over the markups you add to costs in Trip Quote. You are responsible for making
                 sure your prices follow local laws, tax rules (including GST) and consumer protection laws.
               </p>
               <p>
@@ -82,7 +82,7 @@ export default function TermsPage() {
             <section id="suppliers">
               <h2>3. Suppliers and third-party data</h2>
               <p>
-                Quick Quotes may connect to third-party suppliers, aggregators or other services. We can&apos;t
+                Trip Quote may connect to third-party suppliers, aggregators or other services. We can&apos;t
                 guarantee that their availability or prices are accurate until a booking is confirmed with them.
               </p>
               <p>
@@ -98,7 +98,7 @@ export default function TermsPage() {
                 DMCs, and by your own terms with your clients. We only pass on the supplier&apos;s cancellation terms.
               </p>
               <p>
-                <b>Your Quick Quotes subscription:</b> you can cancel any time. How cancellation and payments work is
+                <b>Your Trip Quote subscription:</b> you can cancel any time. How cancellation and payments work is
                 explained in our <Link href="/refunds">Cancellation Policy</Link>.
               </p>
             </section>
@@ -106,7 +106,7 @@ export default function TermsPage() {
             <section id="availability">
               <h2>5. Service availability</h2>
               <p>
-                Quick Quotes is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo;. We work hard to keep it
+                Trip Quote is provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo;. We work hard to keep it
                 running smoothly and aim for 99.9% uptime, but we can&apos;t promise that the Android app, web
                 dashboard or quote features will always be error-free or uninterrupted.
               </p>

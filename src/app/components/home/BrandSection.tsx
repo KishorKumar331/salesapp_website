@@ -9,7 +9,7 @@ export default function BrandSection() {
             <div className="eyebrow" style={{ color: "#C4B5FD" }}>You already do the work</div>
             <h2>You&apos;re running a travel business. It&apos;s time it had your name on it.</h2>
             <p className="sub">
-              Every trip you sell under someone else&apos;s name builds their brand. Quick Quotes puts yours on every
+              Every trip you sell under someone else&apos;s name builds their brand. Trip Quote puts yours on every
               quote, invoice and website, and you can start alongside your job.
             </p>
           </div>

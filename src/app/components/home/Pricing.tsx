@@ -17,7 +17,7 @@ export default function Pricing() {
           <div className="r"><span>Quotation dashboard</span><s>₹3,000 / month</s></div>
           <div className="r"><span>Mobile app</span><s>₹1,000 / month</s></div>
           <div className="you">
-            <span>With Quick Quotes, you pay</span>
+            <span>With Trip Quote, you pay</span>
             <b>₹1,999<span> /month</span></b>
             <span>+ GST · website, dashboard and app included</span>
           </div>

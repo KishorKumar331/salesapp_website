@@ -21,9 +21,9 @@ export default function Navbar() {
     <nav className="qq qq-nav">
       <div className="wrap">
         <Link className="logo" href="/" onClick={() => setOpen(false)}>
-          <i>QQ</i>
+          <i>TQ</i>
           <span>
-            Quick Quotes<small>By IP</small>
+            Trip Quote<small>By IP</small>
           </span>
         </Link>
         <div className="links">

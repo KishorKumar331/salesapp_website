@@ -4,7 +4,7 @@ import Footer from "../components/Footer";
 import BuilderClient from "../components/builder/BuilderClient";
 
 export const metadata: Metadata = {
-  title: "Free travel quotation maker | Quick Quotes by IP",
+  title: "Free travel quotation maker | Trip Quote by IP",
   description:
     "Fill in your client, hotels and day-wise itinerary, watch the quote build live, and download a polished PDF to share on WhatsApp. Free, no sign-up.",
 };

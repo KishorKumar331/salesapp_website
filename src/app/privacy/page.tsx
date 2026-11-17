@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Footer from "../components/Footer";
 
 export const metadata: Metadata = {
-  title: "Privacy & Security Policy | Quick Quotes by IP",
+  title: "Privacy & Security Policy | Trip Quote by IP",
   description:
-    "How Quick Quotes collects, uses, protects and deletes your data and your clients' data, and the rights you have under Indian law.",
+    "How Trip Quote collects, uses, protects and deletes your data and your clients' data, and the rights you have under Indian law.",
 };
 
 const UPDATED = "29 October 2026";
@@ -39,7 +39,7 @@ export default function PrivacyPage() {
             <span className="tag">Privacy &amp; security</span>
             <h1 style={{ maxWidth: 820 }}>Your data, and your clients&apos; data, stay yours.</h1>
             <p className="lead" style={{ maxWidth: 680 }}>
-              This policy explains, in plain words, what Quick Quotes collects, why, how we protect it, and how you can
+              This policy explains, in plain words, what Trip Quote collects, why, how we protect it, and how you can
               see, change or delete it.
             </p>
             <div className="meta">
@@ -48,7 +48,7 @@ export default function PrivacyPage() {
             </div>
             <div className="summary">
               <div><b>We never sell data</b>Not yours, and not your clients&apos;.</div>
-              <div><b>Your client list is yours</b>We only process it to run Quick Quotes for you.</div>
+              <div><b>Your client list is yours</b>We only process it to run Trip Quote for you.</div>
               <div><b>Encrypted</b>In transit and at rest, on secure cloud servers.</div>
               <div><b>You&apos;re in control</b>Access, correct, export or delete any time.</div>
             </div>
@@ -67,9 +67,9 @@ export default function PrivacyPage() {
             <section id="about">
               <h2>1. Who we are</h2>
               <p>
-                Quick Quotes is a travel quotation and booking tool made by <b>IP</b>, based in New Delhi,
-                India (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers the IP website, the Quick Quotes web
-                dashboard, the Quick Quotes Android app, and the websites we build for subscribers.
+                Trip Quote is a travel quotation and booking tool made by <b>IP</b>, based in New Delhi,
+                India (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers the IP website, the Trip Quote web
+                dashboard, the Trip Quote Android app, and the websites we build for subscribers.
               </p>
               <p>
                 We follow India&apos;s Information Technology Act, 2000 and its rules, and the Digital Personal Data
@@ -79,7 +79,7 @@ export default function PrivacyPage() {
 
             <section id="two-kinds">
               <h2>2. Your data vs your clients&apos; data</h2>
-              <p>Quick Quotes handles two different kinds of personal data, and we treat them differently.</p>
+              <p>Trip Quote handles two different kinds of personal data, and we treat them differently.</p>
               <h3>Your account data</h3>
               <p>
                 Your name, email, phone number and business details. We decide how this is used, so for this data we are
@@ -89,7 +89,7 @@ export default function PrivacyPage() {
               <p>
                 The leads, travellers, itineraries, quotes and invoices you add. This is your business data. You decide
                 what goes in and why, so <b>you</b> are the Data Fiduciary for it, and we act as your{" "}
-                <b>Data Processor</b>: we store and process it only to run Quick Quotes for you.
+                <b>Data Processor</b>: we store and process it only to run Trip Quote for you.
               </p>
               <div className="callout">
                 <b>In short:</b> we never look through, sell, or market to your clients. Their details are used only to
@@ -139,7 +139,7 @@ export default function PrivacyPage() {
               </p>
               <p>
                 For your clients&apos; data, you are responsible for having a valid reason or their consent to add them to
-                Quick Quotes, and for telling them how you use their details.
+                Trip Quote, and for telling them how you use their details.
               </p>
             </section>
 
@@ -147,7 +147,7 @@ export default function PrivacyPage() {
               <h2>6. Who we share it with</h2>
               <p>We never sell or rent personal data. We share it only in these cases:</p>
               <ul>
-                <li><b>Service providers</b> who help us run Quick Quotes, under contracts that require them to protect it: cloud hosting (Amazon Web Services), our payment gateway, and email, SMS and push-notification providers.</li>
+                <li><b>Service providers</b> who help us run Trip Quote, under contracts that require them to protect it: cloud hosting (Amazon Web Services), our payment gateway, and email, SMS and push-notification providers.</li>
                 <li><b>When you share it:</b> when you send a quote on WhatsApp or by email, it goes through those apps under their own privacy policies.</li>
                 <li><b>When the law requires it:</b> to a court, government agency or the Data Protection Board of India, when we are legally required to.</li>
                 <li><b>If our business changes hands:</b> in a merger or sale, your data would pass to the new owner under the same protections, and we would tell you first.</li>
@@ -217,7 +217,7 @@ export default function PrivacyPage() {
             <section id="travellers">
               <h2>11. For travellers</h2>
               <p>
-                If a travel seller who uses Quick Quotes sent you a quote, they control your details, not us. Please
+                If a travel seller who uses Trip Quote sent you a quote, they control your details, not us. Please
                 contact them first to see, correct or delete your information. If you can&apos;t reach them, write to us
                 and we&apos;ll help pass your request on.
               </p>
@@ -227,7 +227,7 @@ export default function PrivacyPage() {
               <h2>12. Websites we build for you</h2>
               <p>
                 If we build a website for your business, you own it and the domain, and enquiries from it go straight
-                into your Quick Quotes account. For enquiries from your website visitors, you are the Data Fiduciary and
+                into your Trip Quote account. For enquiries from your website visitors, you are the Data Fiduciary and
                 we are your Data Processor.
               </p>
               <p>
@@ -240,7 +240,7 @@ export default function PrivacyPage() {
             <section id="children">
               <h2>13. Children</h2>
               <p>
-                Quick Quotes accounts are only for adults running a business. Family bookings often include children as
+                Trip Quote accounts are only for adults running a business. Family bookings often include children as
                 travellers. If you add a child&apos;s details, you are responsible for having their parent or
                 guardian&apos;s consent.
               </p>
@@ -257,7 +257,7 @@ export default function PrivacyPage() {
             <section id="changes">
               <h2>15. Changes to this policy</h2>
               <p>
-                We may update this policy as Quick Quotes or the law changes. The date at the top shows the latest
+                We may update this policy as Trip Quote or the law changes. The date at the top shows the latest
                 version. For significant changes, we&apos;ll tell you by email or in the app before they take effect.
               </p>
             </section>

@@ -6,7 +6,7 @@ const testimonials = [
   {
     name: "Rahul Sharma",
     role: "Founder, Wanderlust Holidays",
-    content: "QuickQuote cut our quotation turnaround from 3 hours to under 2 minutes. Our lead-to-booking conversion rate jumped by 42% in our first month alone.",
+    content: "Trip Quote cut our quotation turnaround from 3 hours to under 2 minutes. Our lead-to-booking conversion rate jumped by 42% in our first month alone.",
     highlight: "90% time saved per quote",
     initials: "RS",
     color: "from-[#0E3B34] to-[#1C6C5E]"

@@ -28,7 +28,7 @@ export default function FreePlanSection() {
             </h2>
 
             <p className="text-base sm:text-lg text-emerald-100 font-medium mb-10 leading-relaxed max-w-2xl mx-auto">
-              Try QuickQuote with our free plan. Build day-wise travel quotes, export client-ready PDFs, and manage your daily bookings without complicated setup fees. Experience the best free travel agent software designed for modern sales.
+              Try Trip Quote with our free plan. Build day-wise travel quotes, export client-ready PDFs, and manage your daily bookings without complicated setup fees. Experience the best free travel agent software designed for modern sales.
             </p>
 
             {/* Checklist */}
@@ -59,7 +59,7 @@ export default function FreePlanSection() {
                 Create Free Account <ArrowRight className="w-5 h-5" />
               </a>
               <a
-                href="mailto:tech.support@incognitosolution.com?subject=QuickQuote Demo Request"
+                href="mailto:tech.support@incognitosolution.com?subject=Trip Quote Demo Request"
                 className="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white border border-white/20 px-8 py-4 rounded-full font-bold text-base transition-all flex items-center justify-center gap-2"
               >
                 Book a Guided Demo

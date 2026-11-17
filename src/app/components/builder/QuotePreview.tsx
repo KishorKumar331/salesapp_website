@@ -118,7 +118,7 @@ export default function QuotePreview({ quote: q }: { quote: Quote }) {
           <div><small>READY TO BOOK?</small><b>{brand}</b></div>
           <div className="r">{q.brand.phone ? <b>{q.brand.phone}</b> : null}{q.brand.email ? <span>{q.brand.email}</span> : null}</div>
         </div>
-        <p className="qp-made">Made with <b>Quick Quotes by IP</b></p>
+        <p className="qp-made">Made with <b>Trip Quote by IP</b></p>
       </div>
     </div>
   );
