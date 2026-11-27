@@ -23,7 +23,7 @@ export default function Navbar() {
         <Link className="logo" href="/" onClick={() => setOpen(false)}>
           <i>TQ</i>
           <span>
-            Trip Quote<small>By IP</small>
+            Trip Quotes<small>By IP</small>
           </span>
         </Link>
         <div className="links">

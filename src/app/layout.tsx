@@ -21,7 +21,7 @@ const jakarta = Plus_Jakarta_Sans({
   weight: ["400", "500", "600", "700", "800"],
 });
 
-const TITLE = "Trip Quote by IP: travel quotes in a minute";
+const TITLE = "Trip Quotes by IP: travel quotes in a minute";
 const DESCRIPTION =
   "Make day-wise travel quotes, branded PDFs and invoices from your phone in about a minute. Built for independent travel sellers in India. Free to start.";
 
@@ -33,13 +33,13 @@ export const metadata: Metadata = {
     "travel itinerary maker",
     "travel agent CRM India",
     "quotation app for travel agents",
-    "Trip Quote",
+    "Trip Quotes",
   ],
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
     url: "https://www.incognitosolution.com",
-    siteName: "Trip Quote by IP",
+    siteName: "Trip Quotes by IP",
     locale: "en_IN",
     type: "website",
   },
